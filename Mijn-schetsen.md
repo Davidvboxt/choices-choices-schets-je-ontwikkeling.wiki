@@ -6,12 +6,12 @@ Hoe heb ik de afgelopen tijd gewerkt aan de verschillende gedragscriteria? Hier 
 ## Ik over 1 jaar
 Over minder dan een jaar ven ik afgestudeerd als Frontender. Hier maak ik een tekening over mezelf over precies een jaar. Ik vertel erin mijn gewenste situatie zoals bijvoorbeeld wat mijn omgeving is, wat ik zeg, wat ik denk en wat mijn rol/functie is.
 
-<img width="516" alt="image" src="https://github.com/Davidvboxt/choices-choices-schets-je-ontwikkeling/assets/112856021/bda23f95-f5b2-442f-94a6-043c112ded72">
+<img width="516" alt="image" src="https://github.com/Davidvboxt/choices-choices-schets-je-ontwikkeling/assets/112856021/e1b7105d-2a1e-4cbc-a67a-3c8967333f93">
 
 ## Tijdlijn
 Hierin denk ik na over hoe ik de gewenste situatie kan bereiken. Ik teken een tijdlijn waarop ik de belangrijkste mijlpalen (stage, vrije ruimte, afstuderen) neerzet.
 
-<img width="516" alt="image" src="https://github.com/Davidvboxt/choices-choices-schets-je-ontwikkeling/assets/112856021/e1b7105d-2a1e-4cbc-a67a-3c8967333f93">
+<img width="516" alt="image" src="https://github.com/Davidvboxt/choices-choices-schets-je-ontwikkeling/assets/112856021/bda23f95-f5b2-442f-94a6-043c112ded72">
 
 ### Feedback Tijdlijn
 
