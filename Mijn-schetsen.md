@@ -1,3 +1,7 @@
+Wie ben ik en wat wil ik nog bereiken
+
+![schets ontwikkeling](https://github.com/Davidvboxt/choices-choices-schets-je-ontwikkeling/assets/112856021/26933dbc-307a-495f-b7a7-9a80c23d9b26)
+
 ## Spinnenweb
 Hoe heb ik de afgelopen tijd gewerkt aan de verschillende gedragscriteria? Hier teken ik een spinnenweb diagram. Hierin geef ik mezelf een score over wat al heel goed gaat en waar moet je de komende periode hard aan werken.
 
