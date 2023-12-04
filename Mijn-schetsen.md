@@ -1,4 +1,6 @@
-Wie ben ik en wat wil ik nog bereiken
+## Wie ben ik en wat wil ik nog bereiken
+
+Dit is een schets die ik samen met Suus heb ontworpen. Hierin vertel ik wie ik ben en wat mijn beperkingen zijn.
 
 ![schets ontwikkeling](https://github.com/Davidvboxt/choices-choices-schets-je-ontwikkeling/assets/112856021/26933dbc-307a-495f-b7a7-9a80c23d9b26)
 
